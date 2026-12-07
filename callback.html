@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>localpost sign-in</title>
+<style>
+  body { font: 17px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; color: #1a1a1a; }
+  textarea { width: 100%; height: 7rem; font: 14px ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<h1>Signed in</h1>
+<p>Copy this address and paste it into the terminal where <code>auth.py</code> is waiting. It holds a one-time code;
+this page sends it nowhere.</p>
+<label for="url">Address</label>
+<textarea id="url" readonly></textarea>
+<script>
+  const box = document.getElementById('url');
+  box.value = location.href;
+  box.addEventListener('focus', () => box.select());
+</script>
+</body>
+</html>
